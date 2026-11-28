@@ -1,4 +1,4 @@
-"""Smart Money Concepts (SMC) Agent — Liquidity Sweep, Fair Value Gap (FVG), and Structure Shift."""
+"""Smart Money Concepts (SMC) Agent — Heuristic Price-Volume Liquidity Sweeps, FVG & Structure Shift."""
 import pandas as pd
 
 from app.models.schemas import AgentResult, IndicatorSnapshot, VerdictType
@@ -25,7 +25,7 @@ def run_smc_agent(df: pd.DataFrame, snap: IndicatorSnapshot) -> AgentResult:
     sell_side_swept = False
     swept_level = None
 
-    # 1. Liquidity Sweep Detection (wick pierces prior swing level and closes back inside)
+    # 1. Heuristic Liquidity Sweep Detection (wick pierces prior swing level and closes back inside)
     for _, bar in recent.iterrows():
         h, l, c = float(bar["high"]), float(bar["low"]), float(bar["close"])
         for sh in prior_highs:
@@ -37,18 +37,26 @@ def run_smc_agent(df: pd.DataFrame, snap: IndicatorSnapshot) -> AgentResult:
                 sell_side_swept = True
                 swept_level = sl
 
+    vol_note = f"vol {snap.volume_ratio:.2f}x avg" if snap.volume > 0 else "no volume feed"
+
     if buy_side_swept and not sell_side_swept:
         score -= 40
-        evidence.append(f"Buy-side liquidity sweep above {_fmt_price(swept_level)} (stop-hunt reversal risk)")
+        evidence.append(
+            f"Heuristic buy-side liquidity sweep above {_fmt_price(swept_level)} ({vol_note}; potential stop-hunt reversal)"
+        )
     elif sell_side_swept and not buy_side_swept:
         score += 40
-        evidence.append(f"Sell-side liquidity sweep below {_fmt_price(swept_level)} (institutional demand reclaim)")
+        evidence.append(
+            f"Heuristic sell-side liquidity sweep below {_fmt_price(swept_level)} ({vol_note}; potential demand reclaim)"
+        )
     elif buy_side_swept and sell_side_swept:
-        evidence.append("Both buy-side and sell-side liquidity swept in last 5 bars (choppy stop-run)")
+        evidence.append(
+            "Heuristic check: both buy-side and sell-side swing liquidity swept in last 5 bars (choppy stop-run)"
+        )
     else:
-        evidence.append("No clean swing liquidity sweep in last 5 bars")
+        evidence.append("Heuristic check: no swing-level liquidity sweep detected in last 5 bars")
 
-    # 2. Fair Value Gap (FVG) check in last 12 bars
+    # 2. Fair Value Gap (FVG) price imbalance heuristic in last 12 bars
     fvg_window = df.tail(12).reset_index(drop=True)
     bull_fvg = False
     bear_fvg = False
@@ -64,33 +72,39 @@ def run_smc_agent(df: pd.DataFrame, snap: IndicatorSnapshot) -> AgentResult:
 
     if bull_fvg and not bear_fvg:
         score += 25
-        evidence.append("Active bullish Fair Value Gap (FVG) imbalance below price")
+        evidence.append("Heuristic bullish Fair Value Gap (FVG) price-imbalance zone below current close")
     elif bear_fvg and not bull_fvg:
         score -= 25
-        evidence.append("Active bearish Fair Value Gap (FVG) supply imbalance overhead")
+        evidence.append("Heuristic bearish Fair Value Gap (FVG) supply imbalance overhead")
     elif bull_fvg and bear_fvg:
-        evidence.append("Conflicting bullish and bearish FVGs present")
+        evidence.append("Conflicting bullish and bearish FVG imbalances present")
 
-    # 3. Break of Structure (BOS) / Market Structure Shift
+    # 3. Price-Volume Break of Structure (BOS) heuristic
     if prior_highs and price > prior_highs[-1]:
-        score += 25
-        evidence.append(f"Bullish Break of Structure (close above {_fmt_price(prior_highs[-1])})")
+        vol_boost = 5 if snap.volume_ratio >= 1.2 else 0
+        score += 25 + vol_boost
+        evidence.append(
+            f"Heuristic Bullish Break of Structure above {_fmt_price(prior_highs[-1])} ({vol_note})"
+        )
     elif prior_lows and price < prior_lows[-1]:
-        score -= 25
-        evidence.append(f"Bearish Break of Structure (close below {_fmt_price(prior_lows[-1])})")
+        vol_boost = 5 if snap.volume_ratio >= 1.2 else 0
+        score -= 25 + vol_boost
+        evidence.append(
+            f"Heuristic Bearish Break of Structure below {_fmt_price(prior_lows[-1])} ({vol_note})"
+        )
 
     score = max(-100.0, min(100.0, round(score, 1)))
     if score >= 25:
         verdict: VerdictType = "BULLISH"
-        summary = "Institutional liquidity sweep / bullish structure shift detected."
+        summary = "Heuristic price-volume structure shows bullish sweep / reclaim bias."
         invalidation = snap.recent_swing_low - 0.5 * atr
     elif score <= -25:
         verdict = "BEARISH"
-        summary = "Buy-side liquidity sweep or bearish structure shift detected."
+        summary = "Heuristic price-volume structure flags buy-side sweep / bearish shift."
         invalidation = snap.recent_swing_high + 0.5 * atr
     else:
         verdict = "CAUTION"
-        summary = "Possible liquidity trap or unconfirmed institutional structure."
+        summary = "Heuristic liquidity & price-volume structure is mixed or unconfirmed."
         invalidation = snap.recent_swing_low - 0.5 * atr
 
     confidence = round(min(90.0, max(35.0, abs(score) * 0.8 + 20.0)), 1)

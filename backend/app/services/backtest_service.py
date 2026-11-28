@@ -8,9 +8,9 @@ from app.services.indicators import compute_indicators
 
 
 async def run_backtest(
-    symbol: str, timeframe: Literal["1h", "1d"] = "1d"
+    symbol: str, timeframe: str = "1d"
 ) -> BacktestResponse:
-    norm_symbol, _, _, df, validation = await fetch_market_ohlcv(symbol, timeframe)
+    norm_symbol, _, _, df, validation, _, _, _ = await fetch_market_ohlcv(symbol, timeframe)
     if not validation.is_valid or len(df) < 50:
         raise ValueError(f"Insufficient valid market data for backtesting {norm_symbol}")
 

@@ -1,0 +1,1163 @@
+[
+  {
+    "symbol": "^NSEI",
+    "short_symbol": "NIFTY 50",
+    "name": "NIFTY 50 Index",
+    "exchange": "INDEX",
+    "segment": "INDEX",
+    "sector": "Benchmark Index",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "^NSEBANK",
+    "short_symbol": "BANK NIFTY",
+    "name": "NIFTY Bank Index",
+    "exchange": "INDEX",
+    "segment": "INDEX",
+    "sector": "Sectoral Index",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "^BSESN",
+    "short_symbol": "SENSEX",
+    "name": "BSE SENSEX 30 Index",
+    "exchange": "INDEX",
+    "segment": "INDEX",
+    "sector": "Benchmark Index",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "^CNXIT",
+    "short_symbol": "NIFTY IT",
+    "name": "NIFTY IT Index",
+    "exchange": "INDEX",
+    "segment": "INDEX",
+    "sector": "Sectoral Index",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "^CNXFIN",
+    "short_symbol": "FINNIFTY",
+    "name": "NIFTY Financial Services Index",
+    "exchange": "INDEX",
+    "segment": "INDEX",
+    "sector": "Sectoral Index",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "^CNXAUTO",
+    "short_symbol": "NIFTY AUTO",
+    "name": "NIFTY Auto Index",
+    "exchange": "INDEX",
+    "segment": "INDEX",
+    "sector": "Sectoral Index",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "^CNXPHARMA",
+    "short_symbol": "NIFTY PHARMA",
+    "name": "NIFTY Pharma Index",
+    "exchange": "INDEX",
+    "segment": "INDEX",
+    "sector": "Sectoral Index",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "^CNXMETAL",
+    "short_symbol": "NIFTY METAL",
+    "name": "NIFTY Metal Index",
+    "exchange": "INDEX",
+    "segment": "INDEX",
+    "sector": "Sectoral Index",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "^CNXFMCG",
+    "short_symbol": "NIFTY FMCG",
+    "name": "NIFTY FMCG Index",
+    "exchange": "INDEX",
+    "segment": "INDEX",
+    "sector": "Sectoral Index",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "^CNXENERGY",
+    "short_symbol": "NIFTY ENERGY",
+    "name": "NIFTY Energy Index",
+    "exchange": "INDEX",
+    "segment": "INDEX",
+    "sector": "Sectoral Index",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "^INDIAVIX",
+    "short_symbol": "INDIA VIX",
+    "name": "India Volatility Index",
+    "exchange": "INDEX",
+    "segment": "INDEX",
+    "sector": "Volatility Index",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "^NSEMDCP50",
+    "short_symbol": "NIFTY MIDCAP 50",
+    "name": "NIFTY Midcap 50 Index",
+    "exchange": "INDEX",
+    "segment": "INDEX",
+    "sector": "Broad Index",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "RELIANCE.NS",
+    "short_symbol": "RELIANCE",
+    "name": "Reliance Industries Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Oil & Gas",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "TCS.NS",
+    "short_symbol": "TCS",
+    "name": "Tata Consultancy Services Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "IT Services",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "HDFCBANK.NS",
+    "short_symbol": "HDFCBANK",
+    "name": "HDFC Bank Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Banking",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "ICICIBANK.NS",
+    "short_symbol": "ICICIBANK",
+    "name": "ICICI Bank Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Banking",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "INFY.NS",
+    "short_symbol": "INFY",
+    "name": "Infosys Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "IT Services",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "BHARTIARTL.NS",
+    "short_symbol": "BHARTIARTL",
+    "name": "Bharti Airtel Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Telecom",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "SBIN.NS",
+    "short_symbol": "SBIN",
+    "name": "State Bank of India",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Banking",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "LT.NS",
+    "short_symbol": "LT",
+    "name": "Larsen & Toubro Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Infrastructure",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "ITC.NS",
+    "short_symbol": "ITC",
+    "name": "ITC Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "FMCG",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "AXISBANK.NS",
+    "short_symbol": "AXISBANK",
+    "name": "Axis Bank Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Banking",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "KOTAKBANK.NS",
+    "short_symbol": "KOTAKBANK",
+    "name": "Kotak Mahindra Bank Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Banking",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "BAJFINANCE.NS",
+    "short_symbol": "BAJFINANCE",
+    "name": "Bajaj Finance Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Financial Services",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "HINDUNILVR.NS",
+    "short_symbol": "HINDUNILVR",
+    "name": "Hindustan Unilever Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "FMCG",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "MARUTI.NS",
+    "short_symbol": "MARUTI",
+    "name": "Maruti Suzuki India Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Automobile",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "SUNPHARMA.NS",
+    "short_symbol": "SUNPHARMA",
+    "name": "Sun Pharmaceutical Industries Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Pharma",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "TMPV.NS",
+    "short_symbol": "TMPV",
+    "name": "Tata Motors Passenger Vehicles Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Automobile",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "TITAN.NS",
+    "short_symbol": "TITAN",
+    "name": "Titan Company Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Consumer Durables",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "ASIANPAINT.NS",
+    "short_symbol": "ASIANPAINT",
+    "name": "Asian Paints Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Consumer",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "HCLTECH.NS",
+    "short_symbol": "HCLTECH",
+    "name": "HCL Technologies Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "IT Services",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "WIPRO.NS",
+    "short_symbol": "WIPRO",
+    "name": "Wipro Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "IT Services",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "NTPC.NS",
+    "short_symbol": "NTPC",
+    "name": "NTPC Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Power",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "POWERGRID.NS",
+    "short_symbol": "POWERGRID",
+    "name": "Power Grid Corporation of India Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Power",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "ULTRACEMCO.NS",
+    "short_symbol": "ULTRACEMCO",
+    "name": "UltraTech Cement Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Cement",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "ONGC.NS",
+    "short_symbol": "ONGC",
+    "name": "Oil & Natural Gas Corporation Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Oil & Gas",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "M&M.NS",
+    "short_symbol": "M&M",
+    "name": "Mahindra & Mahindra Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Automobile",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "ADANIENT.NS",
+    "short_symbol": "ADANIENT",
+    "name": "Adani Enterprises Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Diversified",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "ADANIPORTS.NS",
+    "short_symbol": "ADANIPORTS",
+    "name": "Adani Ports and Special Economic Zone Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Infrastructure",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "COALINDIA.NS",
+    "short_symbol": "COALINDIA",
+    "name": "Coal India Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Mining",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "TATASTEEL.NS",
+    "short_symbol": "TATASTEEL",
+    "name": "Tata Steel Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Metals",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "JSWSTEEL.NS",
+    "short_symbol": "JSWSTEEL",
+    "name": "JSW Steel Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Metals",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "BAJAJFINSV.NS",
+    "short_symbol": "BAJAJFINSV",
+    "name": "Bajaj Finserv Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Financial Services",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "TECHM.NS",
+    "short_symbol": "TECHM",
+    "name": "Tech Mahindra Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "IT Services",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "INDUSINDBK.NS",
+    "short_symbol": "INDUSINDBK",
+    "name": "IndusInd Bank Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Banking",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "HINDALCO.NS",
+    "short_symbol": "HINDALCO",
+    "name": "Hindalco Industries Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Metals",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "NESTLEIND.NS",
+    "short_symbol": "NESTLEIND",
+    "name": "Nestle India Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "FMCG",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "GRASIM.NS",
+    "short_symbol": "GRASIM",
+    "name": "Grasim Industries Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Diversified",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "DRREDDY.NS",
+    "short_symbol": "DRREDDY",
+    "name": "Dr. Reddy's Laboratories Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Pharma",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "CIPLA.NS",
+    "short_symbol": "CIPLA",
+    "name": "Cipla Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Pharma",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "EICHERMOT.NS",
+    "short_symbol": "EICHERMOT",
+    "name": "Eicher Motors Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Automobile",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "DIVISLAB.NS",
+    "short_symbol": "DIVISLAB",
+    "name": "Divi's Laboratories Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Pharma",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "HEROMOTOCO.NS",
+    "short_symbol": "HEROMOTOCO",
+    "name": "Hero MotoCorp Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Automobile",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "APOLLOHOSP.NS",
+    "short_symbol": "APOLLOHOSP",
+    "name": "Apollo Hospitals Enterprise Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Healthcare",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "BPCL.NS",
+    "short_symbol": "BPCL",
+    "name": "Bharat Petroleum Corporation Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Oil & Gas",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "TATACONSUM.NS",
+    "short_symbol": "TATACONSUM",
+    "name": "Tata Consumer Products Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "FMCG",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "BRITANNIA.NS",
+    "short_symbol": "BRITANNIA",
+    "name": "Britannia Industries Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "FMCG",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "SBILIFE.NS",
+    "short_symbol": "SBILIFE",
+    "name": "SBI Life Insurance Company Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Insurance",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "HDFCLIFE.NS",
+    "short_symbol": "HDFCLIFE",
+    "name": "HDFC Life Insurance Company Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Insurance",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "TRENT.NS",
+    "short_symbol": "TRENT",
+    "name": "Trent Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Retail",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "BEL.NS",
+    "short_symbol": "BEL",
+    "name": "Bharat Electronics Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Defence",
+    "is_nifty50": true
+  },
+  {
+    "symbol": "HAL.NS",
+    "short_symbol": "HAL",
+    "name": "Hindustan Aeronautics Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Defence",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "ETERNAL.NS",
+    "short_symbol": "ETERNAL",
+    "name": "Eternal Limited (Zomato)",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Consumer Tech",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "JIOFIN.NS",
+    "short_symbol": "JIOFIN",
+    "name": "Jio Financial Services Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Financial Services",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "VEDL.NS",
+    "short_symbol": "VEDL",
+    "name": "Vedanta Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Metals",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "DLF.NS",
+    "short_symbol": "DLF",
+    "name": "DLF Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Real Estate",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "PIDILITIND.NS",
+    "short_symbol": "PIDILITIND",
+    "name": "Pidilite Industries Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Chemicals",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "SIEMENS.NS",
+    "short_symbol": "SIEMENS",
+    "name": "Siemens Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Capital Goods",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "ABB.NS",
+    "short_symbol": "ABB",
+    "name": "ABB India Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Capital Goods",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "CHOLAFIN.NS",
+    "short_symbol": "CHOLAFIN",
+    "name": "Cholamandalam Investment and Finance Company Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Financial Services",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "BANKBARODA.NS",
+    "short_symbol": "BANKBARODA",
+    "name": "Bank of Baroda",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Banking",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "PNB.NS",
+    "short_symbol": "PNB",
+    "name": "Punjab National Bank",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Banking",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "CANBK.NS",
+    "short_symbol": "CANBK",
+    "name": "Canara Bank",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Banking",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "GAIL.NS",
+    "short_symbol": "GAIL",
+    "name": "GAIL (India) Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Oil & Gas",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "IOC.NS",
+    "short_symbol": "IOC",
+    "name": "Indian Oil Corporation Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Oil & Gas",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "INDIGO.NS",
+    "short_symbol": "INDIGO",
+    "name": "InterGlobe Aviation Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Aviation",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "IRCTC.NS",
+    "short_symbol": "IRCTC",
+    "name": "Indian Railway Catering and Tourism Corporation Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Travel & Tourism",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "PFC.NS",
+    "short_symbol": "PFC",
+    "name": "Power Finance Corporation Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Financial Services",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "RECLTD.NS",
+    "short_symbol": "RECLTD",
+    "name": "REC Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Financial Services",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "NHPC.NS",
+    "short_symbol": "NHPC",
+    "name": "NHPC Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Power",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "SUZLON.NS",
+    "short_symbol": "SUZLON",
+    "name": "Suzlon Energy Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Renewable Energy",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "YESBANK.NS",
+    "short_symbol": "YESBANK",
+    "name": "Yes Bank Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Banking",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "IDEA.NS",
+    "short_symbol": "IDEA",
+    "name": "Vodafone Idea Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Telecom",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "DMART.NS",
+    "short_symbol": "DMART",
+    "name": "Avenue Supermarts Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Retail",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "NAUKRI.NS",
+    "short_symbol": "NAUKRI",
+    "name": "Info Edge (India) Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Consumer Tech",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "PERSISTENT.NS",
+    "short_symbol": "PERSISTENT",
+    "name": "Persistent Systems Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "IT Services",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "COFORGE.NS",
+    "short_symbol": "COFORGE",
+    "name": "Coforge Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "IT Services",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "MARICO.NS",
+    "short_symbol": "MARICO",
+    "name": "Marico Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "FMCG",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "DABUR.NS",
+    "short_symbol": "DABUR",
+    "name": "Dabur India Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "FMCG",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "GODREJCP.NS",
+    "short_symbol": "GODREJCP",
+    "name": "Godrej Consumer Products Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "FMCG",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "COLPAL.NS",
+    "short_symbol": "COLPAL",
+    "name": "Colgate-Palmolive (India) Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "FMCG",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "HAVELLS.NS",
+    "short_symbol": "HAVELLS",
+    "name": "Havells India Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Consumer Durables",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "VOLTAS.NS",
+    "short_symbol": "VOLTAS",
+    "name": "Voltas Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Consumer Durables",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "DIXON.NS",
+    "short_symbol": "DIXON",
+    "name": "Dixon Technologies (India) Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Electronics",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "POLYCAB.NS",
+    "short_symbol": "POLYCAB",
+    "name": "Polycab India Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Capital Goods",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "TATAELXSI.NS",
+    "short_symbol": "TATAELXSI",
+    "name": "Tata Elxsi Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "IT Services",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "BOSCHLTD.NS",
+    "short_symbol": "BOSCHLTD",
+    "name": "Bosch Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Auto Ancillary",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "AMBUJACEM.NS",
+    "short_symbol": "AMBUJACEM",
+    "name": "Ambuja Cements Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Cement",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "SHREECEM.NS",
+    "short_symbol": "SHREECEM",
+    "name": "Shree Cement Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Cement",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "SRF.NS",
+    "short_symbol": "SRF",
+    "name": "SRF Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Chemicals",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "ASTRAL.NS",
+    "short_symbol": "ASTRAL",
+    "name": "Astral Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Building Materials",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "MOTHERSON.NS",
+    "short_symbol": "MOTHERSON",
+    "name": "Samvardhana Motherson International Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Auto Ancillary",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "BHEL.NS",
+    "short_symbol": "BHEL",
+    "name": "Bharat Heavy Electricals Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Capital Goods",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "SAIL.NS",
+    "short_symbol": "SAIL",
+    "name": "Steel Authority of India Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Metals",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "NMDC.NS",
+    "short_symbol": "NMDC",
+    "name": "NMDC Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "Mining",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "NIFTYBEES.NS",
+    "short_symbol": "NIFTYBEES",
+    "name": "Nippon India ETF Nifty 50 BeES",
+    "exchange": "NSE",
+    "segment": "ETF",
+    "sector": "Index ETF",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "BANKBEES.NS",
+    "short_symbol": "BANKBEES",
+    "name": "Nippon India ETF Bank BeES",
+    "exchange": "NSE",
+    "segment": "ETF",
+    "sector": "Banking ETF",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "GOLDBEES.NS",
+    "short_symbol": "GOLDBEES",
+    "name": "Nippon India ETF Gold BeES",
+    "exchange": "NSE",
+    "segment": "ETF",
+    "sector": "Commodity ETF",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "RELIANCE.BO",
+    "short_symbol": "RELIANCE (BSE)",
+    "name": "Reliance Industries Limited (BSE)",
+    "exchange": "BSE",
+    "segment": "EQUITY",
+    "sector": "Oil & Gas",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "TCS.BO",
+    "short_symbol": "TCS (BSE)",
+    "name": "Tata Consultancy Services Limited (BSE)",
+    "exchange": "BSE",
+    "segment": "EQUITY",
+    "sector": "IT Services",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "HDFCBANK.BO",
+    "short_symbol": "HDFCBANK (BSE)",
+    "name": "HDFC Bank Limited (BSE)",
+    "exchange": "BSE",
+    "segment": "EQUITY",
+    "sector": "Banking",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "INFY.BO",
+    "short_symbol": "INFY (BSE)",
+    "name": "Infosys Limited (BSE)",
+    "exchange": "BSE",
+    "segment": "EQUITY",
+    "sector": "IT Services",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "ICICIBANK.BO",
+    "short_symbol": "ICICIBANK (BSE)",
+    "name": "ICICI Bank Limited (BSE)",
+    "exchange": "BSE",
+    "segment": "EQUITY",
+    "sector": "Banking",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "SBIN.BO",
+    "short_symbol": "SBIN (BSE)",
+    "name": "State Bank of India (BSE)",
+    "exchange": "BSE",
+    "segment": "EQUITY",
+    "sector": "Banking",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "BHARTIARTL.BO",
+    "short_symbol": "BHARTIARTL (BSE)",
+    "name": "Bharti Airtel Limited (BSE)",
+    "exchange": "BSE",
+    "segment": "EQUITY",
+    "sector": "Telecom",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "ITC.BO",
+    "short_symbol": "ITC (BSE)",
+    "name": "ITC Limited (BSE)",
+    "exchange": "BSE",
+    "segment": "EQUITY",
+    "sector": "FMCG",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "LT.BO",
+    "short_symbol": "LT (BSE)",
+    "name": "Larsen & Toubro Limited (BSE)",
+    "exchange": "BSE",
+    "segment": "EQUITY",
+    "sector": "Infrastructure",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "AXISBANK.BO",
+    "short_symbol": "AXISBANK (BSE)",
+    "name": "Axis Bank Limited (BSE)",
+    "exchange": "BSE",
+    "segment": "EQUITY",
+    "sector": "Banking",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "WIPRO.BO",
+    "short_symbol": "WIPRO (BSE)",
+    "name": "Wipro Limited (BSE)",
+    "exchange": "BSE",
+    "segment": "EQUITY",
+    "sector": "IT Services",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "SUNPHARMA.BO",
+    "short_symbol": "SUNPHARMA (BSE)",
+    "name": "Sun Pharmaceutical Industries Limited (BSE)",
+    "exchange": "BSE",
+    "segment": "EQUITY",
+    "sector": "Pharma",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "MARUTI.BO",
+    "short_symbol": "MARUTI (BSE)",
+    "name": "Maruti Suzuki India Limited (BSE)",
+    "exchange": "BSE",
+    "segment": "EQUITY",
+    "sector": "Automobile",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "BAJFINANCE.BO",
+    "short_symbol": "BAJFINANCE (BSE)",
+    "name": "Bajaj Finance Limited (BSE)",
+    "exchange": "BSE",
+    "segment": "EQUITY",
+    "sector": "Financial Services",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "KOTAKBANK.BO",
+    "short_symbol": "KOTAKBANK (BSE)",
+    "name": "Kotak Mahindra Bank Limited (BSE)",
+    "exchange": "BSE",
+    "segment": "EQUITY",
+    "sector": "Banking",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "TITAN.BO",
+    "short_symbol": "TITAN (BSE)",
+    "name": "Titan Company Limited (BSE)",
+    "exchange": "BSE",
+    "segment": "EQUITY",
+    "sector": "Consumer Durables",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "HINDUNILVR.BO",
+    "short_symbol": "HINDUNILVR (BSE)",
+    "name": "Hindustan Unilever Limited (BSE)",
+    "exchange": "BSE",
+    "segment": "EQUITY",
+    "sector": "FMCG",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "HCLTECH.BO",
+    "short_symbol": "HCLTECH (BSE)",
+    "name": "HCL Technologies Limited (BSE)",
+    "exchange": "BSE",
+    "segment": "EQUITY",
+    "sector": "IT Services",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "ASIANPAINT.BO",
+    "short_symbol": "ASIANPAINT (BSE)",
+    "name": "Asian Paints Limited (BSE)",
+    "exchange": "BSE",
+    "segment": "EQUITY",
+    "sector": "Consumer",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "TATASTEEL.BO",
+    "short_symbol": "TATASTEEL (BSE)",
+    "name": "Tata Steel Limited (BSE)",
+    "exchange": "BSE",
+    "segment": "EQUITY",
+    "sector": "Metals",
+    "is_nifty50": false
+  },
+  {
+    "symbol": "KPITTECH.NS",
+    "short_symbol": "KPITTECH",
+    "name": "KPIT Technologies Limited",
+    "exchange": "NSE",
+    "segment": "EQUITY",
+    "sector": "IT Services",
+    "is_nifty50": false
+  }
+]

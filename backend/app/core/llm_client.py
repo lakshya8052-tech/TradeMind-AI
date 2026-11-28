@@ -55,7 +55,10 @@ def _call_gemini(system_prompt: str, user_prompt: str, temperature: float, max_t
         from google import genai
         from google.genai import types
 
-        client = genai.Client(api_key=api_key)
+        client = genai.Client(
+            api_key=api_key,
+            http_options=types.HttpOptions(api_version="v1beta"),
+        )
         response = client.models.generate_content(
             model=settings.GEMINI_MODEL,
             contents=user_prompt,

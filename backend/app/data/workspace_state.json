@@ -1,0 +1,41 @@
+{
+  "chartSettings": {
+    "bullColor": null,
+    "bearColor": null,
+    "customBgColor": null,
+    "showGrid": true,
+    "showPriceScale": true,
+    "showTimeScale": true,
+    "crosshairMode": "normal",
+    "barSpacing": 7,
+    "autoScale": true,
+    "scaleMode": "normal",
+    "showVolume": true
+  },
+  "activeIndicators": [
+    {
+      "uid": "ema_1795811901939_uml4",
+      "id": "ema",
+      "name": "EMA",
+      "category": "TREND",
+      "pane": "overlay",
+      "color": "#F59E0B",
+      "params": {
+        "period": 20
+      },
+      "visible": true
+    },
+    {
+      "uid": "ema_1795811901939_4k90",
+      "id": "ema",
+      "name": "EMA",
+      "category": "TREND",
+      "pane": "overlay",
+      "color": "#38BDF8",
+      "params": {
+        "period": 50
+      },
+      "visible": true
+    }
+  ]
+}

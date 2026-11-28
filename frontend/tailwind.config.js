@@ -7,13 +7,17 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        warm: {
-          bg: '#F7F5F0',
-          card: '#FFFFFF',
-          border: '#E7E2D8',
-          ink: '#1C1917',
-          muted: '#78716C',
-          accent: '#D97706',
+        tm: {
+          canvas: 'var(--bg-canvas)',
+          sidebar: 'var(--bg-sidebar)',
+          surface: 'var(--bg-surface)',
+          elevated: 'var(--bg-elevated)',
+          border: 'var(--border-subtle)',
+          accent: 'var(--accent)',
+          secondary: 'var(--accent-secondary)',
+          bull: 'var(--bull)',
+          bear: 'var(--bear)',
+          warn: 'var(--warn)',
         },
       },
     },

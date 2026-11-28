@@ -4,9 +4,15 @@ Compares the 4 independent strategy agents without blindly averaging them into B
 Computes Disagreement Score (0-100%), separates supporting vs. opposing evidence,
 identifies missing confirmations, and determines ATR-anchored invalidation.
 """
-from typing import List
+from typing import List, Literal
 
-from app.models.schemas import AgentResult, ConflictAnalysis, IndicatorSnapshot, VerdictType
+from app.models.schemas import (
+    AgentResult,
+    ConflictAnalysis,
+    IndicatorSnapshot,
+    MultiTimeframeAlignment,
+    VerdictType,
+)
 
 
 def _fmt_price(val: float) -> str:
@@ -166,4 +172,54 @@ def analyze_strategy_conflicts(
         missing_confirmation=missing_confirmation[:4],
         invalidation_price=invalidation_price,
         invalidation_condition=invalidation_condition,
+    )
+
+
+def _direction_to_bias(direction: VerdictType) -> Literal["BULLISH", "BEARISH", "NEUTRAL"]:
+    if direction == "BULLISH":
+        return "BULLISH"
+    if direction == "BEARISH":
+        return "BEARISH"
+    return "NEUTRAL"
+
+
+def evaluate_multi_timeframe_alignment(
+    primary_tf: Literal["1h", "1d"],
+    secondary_tf: Literal["1d", "1h"],
+    primary_conflict: ConflictAnalysis,
+    secondary_conflict: ConflictAnalysis,
+) -> MultiTimeframeAlignment:
+    """Compare Tactical (1h) vs Macro (1d) directional bias to detect counter-trend traps."""
+    p_bias = _direction_to_bias(primary_conflict.primary_direction)
+    s_bias = _direction_to_bias(secondary_conflict.primary_direction)
+
+    if p_bias == s_bias and p_bias in ("BULLISH", "BEARISH"):
+        status: Literal["ALIGNED", "COUNTER_TREND_TRAP", "MIXED"] = "ALIGNED"
+        summary = (
+            f"{primary_tf.upper()} and {secondary_tf.upper()} are aligned {p_bias} — "
+            f"tactical momentum is moving with the macro structure."
+        )
+    elif (p_bias == "BULLISH" and s_bias == "BEARISH") or (
+        p_bias == "BEARISH" and s_bias == "BULLISH"
+    ):
+        status = "COUNTER_TREND_TRAP"
+        trap_label = "bull trap" if p_bias == "BULLISH" else "bear trap"
+        summary = (
+            f"{primary_tf.upper()} shows {p_bias.title()} momentum, but {secondary_tf.upper()} "
+            f"macro trend is {s_bias.title()} — high risk of a counter-trend {trap_label}."
+        )
+    else:
+        status = "MIXED"
+        summary = (
+            f"{primary_tf.upper()} is {p_bias.title()} while {secondary_tf.upper()} is "
+            f"{s_bias.title()} — wait for multi-timeframe confirmation."
+        )
+
+    return MultiTimeframeAlignment(
+        primary_timeframe=primary_tf,
+        secondary_timeframe=secondary_tf,
+        primary_bias=p_bias,
+        secondary_bias=s_bias,
+        alignment_status=status,
+        summary=summary,
     )
